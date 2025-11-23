@@ -8,7 +8,7 @@
 
     To find the Issues section in your GitHub repository, look for the 'Issues' tab near the top of your repository page.
     
-    http://googleusercontent.com/image_generation_content/0
+    <img width="430" height="85" alt="image" src="https://github.com/user-attachments/assets/953729a8-e4c9-4497-ab52-3e8537c975fb" />
 
 
 
