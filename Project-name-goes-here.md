@@ -6,30 +6,16 @@
 
 * All tasks are managed in **GitHub Issues**.
 
-    To find the Issues section in your GitHub repository, look for the 'Issues' tab near the top of your repository page.
+    To find the `Issues` section in your GitHub repository, look for the 'Issues' tab near the top of your repository page.
     
-    <img width="430" height="85" alt="image" src="https://github.com/user-attachments/assets/953729a8-e4c9-4497-ab52-3e8537c975fb" />
-
+<img width="421" height="53" alt="image" src="https://github.com/user-attachments/assets/034006ab-ce10-443d-8789-d2bd814b418d" />
 
 
     Once you're in the Issues section, you can click on 'New issue' to create a new task.
     
-    http://googleusercontent.com/image_generation_content/1
+    <img width="911" height="185" alt="image" src="https://github.com/user-attachments/assets/3ba52565-f0dd-4181-8a00-3923d6d5f8cf" />
 
 
 
 -----
 
-And here's how it will render:
-
-## 📅 Task Planning and Assignment (Project Management)
-
----
-
-### 🚀 Platform
-
-* All tasks are managed in **GitHub Issues**.
-
-    To find the Issues section in your GitHub repository, look for the 'Issues' tab near the top of your repository page.
-    
-    http://googleusercontent.com/image_generation_content/2
