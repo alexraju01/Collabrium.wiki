@@ -24,3 +24,7 @@ The Purpose of the app is solve the problem of management workload and work due 
 * Relational data (users → workspaces → lists → tasks)
 * Team collaboration basics
 
+
+
+## Schema
+
